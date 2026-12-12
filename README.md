@@ -1,89 +1,121 @@
-# 💸 App de Organização de Finanças Pessoais com Vibe Coding
+# 💰 FinanceAI — Organização Financeira com IA
 
-Aprenda a **criar soluções com IA** de forma criativa, guiando ferramentas como o **Copilot** e o **Lovable** com uma comunicação simples e natural. O foco é desenvolver o conceito de um **App de Organização de Finanças Pessoais**, mas, acima de tudo, aprender o **jeito Vibe de programar com IA**.
+## 📌 Sobre o projeto
 
-## ✨ O que é Vibe Coding
+O FinanceAI é uma proposta de aplicação web para gerenciamento de finanças pessoais com auxílio de inteligência artificial, desenvolvida como parte de um desafio prático da DIO.
 
-**Vibe Coding** é uma forma leve e criativa de desenvolver com IA, baseada em **conversas naturais e bem estruturadas**. Você não precisa escrever código linha por linha. Em vez disso, aprende a **guiar a IA** descrevendo suas ideias de forma clara, com **intenção e contexto**. Em outras palavras:
+O projeto utiliza a metodologia Vibe Coding, na qual ferramentas de inteligência artificial são orientadas por prompts em linguagem natural para auxiliar no desenvolvimento de software.
 
-> Você mostra a vibe da sua ideia e a IA transforma em solução (ou em um caminho para ela).
+## 🎯 Objetivo
 
-## 🎯 Desafio
+Facilitar a organização financeira dos usuários, permitindo acompanhar receitas, despesas e metas financeiras em uma interface moderna e intuitiva.
 
-Problema: Muitas pessoas não conseguem manter um controle financeiro porque os aplicativos exigem muita entrada de dados manual, e a criação de orçamentos é vista como algo tedioso. 
+## 🚀 Funcionalidades propostas
 
-Precisamos de uma solução que permita **controlar as finanças por meio de uma conversa simples**, com **agentes de IA** capazes de criar **planos de economia personalizados e automatizados**. Você deve utilizar as ideias de **Vibe Coding** e **MVP (Produto Mínimo Viável)** para desenvolver o **conceito de um aplicativo** que resolva o problema citado.
+- Dashboard financeiro;
+- Controle de receitas e despesas;
+- Categorização de gastos;
+- Gráficos financeiros;
+- Assistente financeiro com IA;
+- Gerenciamento de metas;
+- Interface responsiva.
 
-> [!IMPORTANT]
-> Você **não precisa construir o código**! O foco está em **usar a IA como sua parceira criativa**, transformando boas ideias e prompts em conceitos funcionais que simulam um produto real.
+## 🛠️ Tecnologias propostas
 
-## 🪄 Etapas do Desafio
+- Lovable;
+- React;
+- TypeScript;
+- Tailwind CSS;
+- Inteligência Artificial Generativa;
+- Engenharia de Prompts;
+- GitHub.
 
-### 1. Saber o que Pedir é a Chave! Otimize seus Prompts!
+## 🧠 Prompt final — PRD
 
-Antes de pedir para a IA "criar um app", é importante definir com clareza o que você quer construir e por quê. Para isso, você vai criar um **PRD (Product Requirements Document)** simplificado, uma especificação que serve como _briefing_ para a IA entender sua ideia.
+# PRD — FinanceAI
 
-Um bom PRD deve descrever o problema, quem será beneficiado, as principais funcionalidades e o que você espera que a IA entregue. Use o modelo abaixo como ponto de partida e adapte conforme o seu estilo:
+## Objetivo
 
-```txt
-# Contexto
-Quero criar um aplicativo de Organização de Finanças Pessoais que funcione por meio de conversas com o usuário.  
-A ideia é facilitar o controle financeiro de forma simples e natural, sem formulários manuais ou planilhas complexas.
+Desenvolva uma aplicação web responsiva chamada FinanceAI, destinada à organização de finanças pessoais com auxílio de inteligência artificial.
 
-# Problema
-Muitas pessoas desistem de controlar seus gastos porque os apps atuais exigem muita entrada manual e pouca personalização.  
-Quero resolver isso com uma experiência de conversa e recomendações automáticas de economia.
+## Público-alvo
 
-# Público-Alvo
-Pessoas que querem começar a organizar suas finanças de forma prática e sem complicação, principalmente iniciantes.
+Estudantes, trabalhadores e pessoas que desejam controlar seus gastos, economizar dinheiro e melhorar sua organização financeira.
 
-# Funcionalidades-Chave
-1. Registrar gastos via chat em linguagem natural.  
-2. Classificar automaticamente as transações.  
-3. Definir e acompanhar metas financeiras.  
-4. Receber dicas de economia do “Agente Financeiro”.  
-5. Visualizar relatórios simples e personalizados.
+## Funcionalidades
 
-# Entregável da IA
-Gerar um plano de MVP com as principais telas, recursos necessários e um esboço de validação inicial.  
-Usar tom educativo e linguagem acessível, em português.
-```
+### Dashboard
+- Exibir saldo total, receitas e despesas mensais.
+- Apresentar gráficos de evolução financeira.
+- Exibir despesas por categoria.
+- Mostrar transações recentes.
 
-Depois de preencher o modelo, use o Copilot Web para revisar e melhorar o seu prompt antes de ir ao Lovable. A ideia é lapidar o texto até que ele fique claro, direto e reflita exatamente a sua intenção.
+### Gerenciamento financeiro
+- Cadastrar, editar e excluir receitas e despesas.
+- Classificar transações por categoria.
+- Filtrar transações por data, categoria e tipo.
+- Utilizar o real brasileiro (BRL) como moeda padrão.
 
-> [!TIP]
-> Pense no PRD/Prompt como “o briefing que a IA precisa para entender sua vibe”. Portanto, quanto mais claro e intencional for o texto, mais próximas do ideal serão as respostas da IA.
+### Assistente de inteligência artificial
+- Analisar os gastos cadastrados.
+- Identificar categorias com maiores despesas.
+- Sugerir formas de economizar.
+- Responder perguntas sobre a situação financeira do usuário.
+- Não inventar informações financeiras.
 
-### 2. Explorando o Lovable na Prática
+### Metas financeiras
+- Criar metas de economia.
+- Definir valores e prazos.
+- Exibir barras de progresso.
+- Acompanhar a evolução das metas.
 
-Com seu PRD pronto e revisado, é hora de colocar a IA em ação. Abra o Lovable, cole seu prompt completo e peça o plano inicial do MVP do seu aplicativo. Como o plano gratuito limita você a 5 interações por dia, seja estratégico:
-- Faça perguntas diretas e construtivas, como “crie o fluxo de telas com base nas funcionalidades listadas” ou “gere uma versão resumida do plano de MVP”;
-- Priorize clareza nas instruções para aproveitar ao máximo cada resposta;
+## Interface e experiência do usuário
 
-Durante essa etapa, você pode orientar a IA para três entregas principais:
-1. Agente Financeiro: defina o comportamento e o tom de voz de um consultor financeiro pessoal, alinhado ao público e objetivo do app.
-2. Fluxo de Telas: peça à IA para gerar o fluxo conceitual de telas com base nas funcionalidades descritas no PRD, simulando a interação por conversa.
-3. Plano de MVP: solicite um resumo das 5 funcionalidades principais, dos recursos necessários e um plano de validação inicial (como medir se o app cumpre seu propósito).
+- Design moderno, minimalista e intuitivo.
+- Tema escuro com detalhes em verde.
+- Menu de navegação lateral.
+- Cards com indicadores financeiros.
+- Gráficos interativos.
+- Layout responsivo para computadores e celulares.
+- Interface em português brasileiro.
 
-> [!TIP]
-> Se preferir, você pode fazer tudo com o **Copilot**. O importante é exercitar a habilidade de transformar intenções em instruções claras e testar os limites da IA como parceira criativa.
+## Requisitos técnicos
 
-### 3. Entregando o Desafio na DIO
+- Utilizar React, TypeScript e Tailwind CSS.
+- Organizar o código em componentes reutilizáveis.
+- Utilizar dados fictícios para demonstrar as funcionalidades.
+- Permitir persistência local das transações.
+- Caso não exista integração real com um modelo de IA, identificar claramente o assistente como uma demonstração simulada.
+- Não expor chaves de API no frontend.
 
-Finalize seu projeto criando um **repositório no GitHub** (pode ser um **fork** deste).  
-No README do seu repositório, inclua:
+## Critérios de aceitação
 
-- Seu **prompt final** (PRD);  
-- Prints ou pequenos vídeos das interações com a IA;  
-- Um resumo do que o seu **App de Finanças Pessoais** faz;  
-- Uma breve **reflexão sobre o processo**:
-  - O que funcionou bem?  
-  - O que não funcionou como o esperado?  
-  - O que aprendeu sobre conversar com IAs?
+- Todas as páginas devem possuir navegação funcional.
+- Os botões devem executar suas respectivas ações.
+- Os indicadores financeiros devem ser atualizados após alterações nas transações.
+- Os gráficos devem refletir os dados cadastrados.
+- A aplicação deve funcionar em dispositivos móveis.
 
-> [!TIP]
-> Publique seu repositório e compartilhe o link na plataforma da DIO! Sua entrega é a prova de que você domina o raciocínio de Vibe Coding, mesmo sem escrever uma única linha de código.
+Crie um MVP funcional, visualmente agradável e preparado para futuras integrações com banco de dados e inteligência artificial.
 
-## 💬 Conclusão
+## 📸 Evidências do desenvolvimento
+<img width="1022" height="767" alt="image" src="https://github.com/user-attachments/assets/ea414502-239b-43d0-ad11-a8f6e66f3206" />
 
-Vibe Coding é sobre clareza, curiosidade e criatividade, não sobre perfeição técnica. O verdadeiro objetivo aqui é aprender a pensar junto com a IA, transformando ideias em conceitos reais e enxergando a tecnologia como uma extensão do seu raciocínio criativo. Cada interação é um experimento, quanto mais clara for sua intenção, mais surpreendente será o resultado.
+
+## 📚 Aprendizados
+
+O desafio proporciona uma experiência prática com Vibe Coding, demonstrando a importância de elaborar prompts claros, definir requisitos e estabelecer critérios de aceitação para orientar ferramentas de inteligência artificial.
+
+A proposta também permite compreender como a IA pode auxiliar na prototipação de aplicações e na transformação de ideias em soluções digitais.
+
+## 🔗 Acesso ao projeto
+
+https://grana-em-equil.lovable.app
+
+## 📝 Conclusão
+
+O FinanceAI demonstra o potencial da inteligência artificial no desenvolvimento de aplicações voltadas à organização financeira, explorando a combinação entre criatividade, tecnologia e engenharia de prompts.
+
+---
+
+Projeto desenvolvido para fins educacionais como parte de um desafio da DIO.
